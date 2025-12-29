@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085952169108",
+    "project_id": "butique-do-croche",
+    "storage_bucket": "butique-do-croche.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085952169108:android:c4d5cc228454706d2b1081",
+        "android_client_info": {
+          "package_name": "com.jalison955.butiquedocroche"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjJ0_2KUK7eabqFUj9NBuIYu1a7-M9cPc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="produto">#9C27B0</color>
+    <color name="produto_variante">#8E24AA</color>
+    <color name="produto_light">#BA68C8</color>
+
+    <color name="venda">#FFC107</color>
+    <color name="venda_variante">#FFB300</color>
+    <color name="venda_light">#FFD54F</color>
+
+    <color name="cliente">#009688</color>
+    <color name="cliente_variante">#00897B</color>
+    <color name="cliente_light">#4DB6AC</color>
+
+    <color name="primaria">#E70001</color>
+    <color name="primaria_variante">#AA0407</color>
+    <color name="secundaria">#F70000</color>
+
+    <color name="cinza_divisor_claro">#CACACA</color>
+    <color name="cinza_divisor_escuro">#ABABAB</color>
+
+    <color name="cinza_fundo">#E0E0E0</color>
+    <color name="cinza_fundo_escuro">#D0D0D0</color>
+    <color name="cinza_fundo_claro">#F0F0F0</color>
+
+    <color name="fundo">#606060</color>
+
+</resources>

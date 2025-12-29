@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Cor de fundo -->
+    <item >
+        <shape android:shape="rectangle">
+            <!-- Cor de fundo -->
+            <solid android:color="@android:color/transparent" /> <!-- Substitua pela cor desejada -->
+        </shape>
+    </item>
+
+    <!-- 2. Linha da Borda inferior -->
+    <item android:gravity="bottom"> <!-- Alinha esta camada à esquerda -->
+        <shape android:shape="rectangle">
+            <!-- Largura da borda -->
+            <size android:height="1dp" />
+            <!-- Cor da borda -->
+            <solid android:color="@color/cinza_divisor_escuro" /> <!-- Substitua pela cor desejada -->
+        </shape>
+    </item>
+
+</layer-list>
